@@ -1,11 +1,11 @@
 {
   "name": "ConsoleBuddy",
-  "version_number": "2.0.14",
+  "version_number": "2.0.15",
   "website_url": "https://github.com/Vapok/ConsoleBuddy",
   "description": "A simple Valheim mod that allows you to adjust the look and feel of the in-game Console",
   "dependencies": [
     "denikson-BepInExPack_Valheim-5.4.2360",
-    "ValheimModding-Jotunn-2.30.2",
+    "ValheimModding-Jotunn-2.30.3",
     "ValheimModding-YamlDotNet-16.3.1"
   ]
 }
