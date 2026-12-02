@@ -1,9 +1,13 @@
-# 2.0.15 - Valheim 1.0.32 Update & Dependency Alignment
-* **Compatibility**: Updated Jotunn to 2.30.3 and dependencies for Valheim 1.0.32 stability.
+# 2.0.16 - Store Packaging & Dependency Alignment
+* **Compatibility**: Updated internal dependencies and store build packaging.
 
 <details>
 <summary><b>2.0 Changelog History (Valheim Release)</b> (<i>click to expand</i>)</summary>
 
+
+
+### 2.0.15 - Valheim 1.0.32 Update & Dependency Alignment
+* **Compatibility**: Updated Jotunn to 2.30.3 and dependencies for Valheim 1.0.32 stability.
 
 ### 2.0.14 - Valheim 1.0.30 Update & Dependency Alignment
 * **Compatibility**: Updated dependencies for Valheim 1.0.30 stability.
